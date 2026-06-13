@@ -1,0 +1,167 @@
+{
+  "num_questions": 20,
+  "recall@5_mean": 0.9,
+  "faithfulness_mean": 0.775,
+  "details": [
+    {
+      "id": "q01",
+      "question": "近7天铜价走势如何?",
+      "recall@5": 1.0,
+      "faithfulness": 1.0,
+      "answer_preview": "根据 3 条相关记录，回答如下：\n\n【price/lme_copper】COPPER LME 2026-06-09 (2026-06-09T04:00:00+00:00)\n[PRICE] COPPER LME 2026-06-09\nDate: 2026-06-09\nMeta: metal=copper, exchange=LME, price=6.302499771118164, unit=USD",
+      "top_source": "COPPER LME 2026-06-09"
+    },
+    {
+      "id": "q02",
+      "question": "LME锌价最近有什么变化?",
+      "recall@5": 1.0,
+      "faithfulness": 0.5,
+      "answer_preview": "根据 5 条相关记录，回答如下：\n\n【price/lme_nickel】NICKEL LME 2026-06-12 14:00 (2026-06-12T14:00:00+00:00)\n[PRICE] NICKEL LME 2026-06-12 14:00\nDate: 2026-06-12\nMeta: metal=nickel, exchange=LME, price=18083.72, unit=",
+      "top_source": "NICKEL LME 2026-06-12 14:00"
+    },
+    {
+      "id": "q03",
+      "question": "镍价近30天收盘价是多少?",
+      "recall@5": 1.0,
+      "faithfulness": 1.0,
+      "answer_preview": "根据 5 条相关记录，回答如下：\n\n【price/lme_nickel】NICKEL LME 2026-06-12 12:00 (2026-06-12T12:00:00+00:00)\n[PRICE] NICKEL LME 2026-06-12 12:00\nDate: 2026-06-12\nMeta: metal=nickel, exchange=LME, price=18108.4, unit=U",
+      "top_source": "NICKEL LME 2026-06-12 12:00"
+    },
+    {
+      "id": "q04",
+      "question": "上海期货交易所锂价最近表现?",
+      "recall@5": 1.0,
+      "faithfulness": 1.0,
+      "answer_preview": "根据 5 条相关记录，回答如下：\n\n【price/shfe_lithium】LITHIUM SHFE 2026-05-15 10:00 (2026-05-15T10:00:00+00:00)\n[PRICE] LITHIUM SHFE 2026-05-15 10:00\nDate: 2026-05-15\nMeta: metal=lithium, exchange=SHFE, price=104402.",
+      "top_source": "LITHIUM SHFE 2026-05-15 10:00"
+    },
+    {
+      "id": "q05",
+      "question": "铁矿石62%指数 Mysteel 最新价格?",
+      "recall@5": 1.0,
+      "faithfulness": 1.0,
+      "answer_preview": "根据 5 条相关记录，回答如下：\n\n【price/mysteel_iron_ore】IRON_ORE Mysteel 2026-05-26 14:00 (2026-05-26T14:00:00+00:00)\n[PRICE] IRON_ORE Mysteel 2026-05-26 14:00。Meta: metal=iron_ore, exchange=Mysteel, price=767\n\n【pr",
+      "top_source": "IRON_ORE Mysteel 2026-05-26 14:00"
+    },
+    {
+      "id": "q06",
+      "question": "近7天澳洲锂出口政策有何变化?",
+      "recall@5": 1.0,
+      "faithfulness": 1.0,
+      "answer_preview": "根据 3 条相关记录，回答如下：\n\n【policy/au_disr_critical_minerals】Australia releases updated Critical Minerals Strategy (2026-06-07) (2026-06-07T22:00:00.750321+00:00)\n[POLICY] Australia releases updated Critical M",
+      "top_source": "Australia releases updated Critical Minerals Strategy (2026-06-07)"
+    },
+    {
+      "id": "q07",
+      "question": "澳大利亚关键矿产战略主要内容是什么?",
+      "recall@5": 1.0,
+      "faithfulness": 1.0,
+      "answer_preview": "根据 4 条相关记录，回答如下：\n\n【policy/au_disr_critical_minerals】Australia releases updated Critical Minerals Strategy (2026-05-16) (2026-05-16T17:00:00.750321+00:00)\n[POLICY] Australia releases updated Critical M",
+      "top_source": "Australia releases updated Critical Minerals Strategy (2026-05-16)"
+    },
+    {
+      "id": "q08",
+      "question": "中国稀土集团最近发布了什么政策或新闻?",
+      "recall@5": 1.0,
+      "faithfulness": 1.0,
+      "answer_preview": "根据 5 条相关记录，回答如下：\n\n【policy/china_re_group】中国稀土集团召开2025年资源保障工作会议 (2026-05-22) (2026-05-22T17:00:00.747324+00:00)\n[POLICY] 中国稀土集团召开2025年资源保障工作会议 (2026-05-22)\nDate: 2026-05-22\nMeta: seed=True, index=90\n会议",
+      "top_source": "中国稀土集团召开2025年资源保障工作会议 (2026-05-22)"
+    },
+    {
+      "id": "q09",
+      "question": "中国稀土出口管制相关报道?",
+      "recall@5": 1.0,
+      "faithfulness": 0.5,
+      "answer_preview": "根据 4 条相关记录，回答如下：\n\n【policy/china_re_group】中国稀土集团与国际矿业企业签署合作协议 (2026-05-28) (2026-05-28T03:00:00.747324+00:00)\n[POLICY] 中国稀土集团与国际矿业企业签署合作协议 (2026-05-28)\nDate: 2026-05-28\nMeta: seed=True, index=102\n将在稀土下",
+      "top_source": "中国稀土集团与国际矿业企业签署合作协议 (2026-05-28)"
+    },
+    {
+      "id": "q10",
+      "question": "澳洲 DISR 关键矿产政策更新?",
+      "recall@5": 1.0,
+      "faithfulness": 1.0,
+      "answer_preview": "根据 4 条相关记录，回答如下：\n\n【policy/au_disr_critical_minerals】Australia releases updated Critical Minerals Strategy (2026-05-24) (2026-05-24T23:00:00.750321+00:00)\n[POLICY] Australia releases updated Critical M",
+      "top_source": "Australia releases updated Critical Minerals Strategy (2026-05-24)"
+    },
+    {
+      "id": "q11",
+      "question": "最近矿业并购新闻有哪些?",
+      "recall@5": 1.0,
+      "faithfulness": 1.0,
+      "answer_preview": "根据 3 条相关记录，回答如下：\n\n【news/mining_com】Mining M&A value surges in Q1, but deal count plunges: S&P (2026-06-10T17:10:21+00:00)\nhe firm highlighted a strong resurgence in deals involving companies in the me",
+      "top_source": "Mining M&A value surges in Q1, but deal count plunges: S&P"
+    },
+    {
+      "id": "q12",
+      "question": "铜矿供应短缺相关新闻?",
+      "recall@5": 0.0,
+      "faithfulness": 0.5,
+      "answer_preview": "根据 5 条相关记录，回答如下：\n\n【price/mysteel_iron_ore】Iron Ore Mysteel 2026-05-13 (2026-05-13T13:30:00+00:00)\n[PRICE] Iron Ore Mysteel 2026-05-13\nDate: 2026-05-13\nMeta: metal=iron_ore, exchange=Mysteel, price=42.",
+      "top_source": "Iron Ore Mysteel 2026-05-13"
+    },
+    {
+      "id": "q13",
+      "question": "S&P Global 金属市场最新分析?",
+      "recall@5": 1.0,
+      "faithfulness": 1.0,
+      "answer_preview": "根据 3 条相关记录，回答如下：\n\n【news/mining_com】Central Asia Metals’ copper-zinc production outpaces last year (2026-06-10T16:13:11+00:00)\n[NEWS] Central Asia Metals’ copper-zinc production outpaces last year\nDate",
+      "top_source": "Central Asia Metals’ copper-zinc production outpaces last year"
+    },
+    {
+      "id": "q14",
+      "question": "锂矿投资最新动态?",
+      "recall@5": 1.0,
+      "faithfulness": 1.0,
+      "answer_preview": "根据 5 条相关记录，回答如下：\n\n【price/shfe_lithium】LITHIUM SHFE 2026-05-20 15:00 (2026-05-20T15:00:00+00:00)\n[PRICE] LITHIUM SHFE 2026-05-20 15:00\nDate: 2026-05-20\nMeta: metal=lithium, exchange=SHFE, price=100932.",
+      "top_source": "LITHIUM SHFE 2026-05-20 15:00"
+    },
+    {
+      "id": "q15",
+      "question": "镍矿生产中断新闻?",
+      "recall@5": 0.0,
+      "faithfulness": 0.0,
+      "answer_preview": "根据 5 条相关记录，回答如下：\n\n【price/mysteel_iron_ore】Iron Ore Mysteel 2026-06-02 (2026-06-02T13:30:00+00:00)\n[PRICE] Iron Ore Mysteel 2026-06-02\nDate: 2026-06-02\nMeta: metal=iron_ore, exchange=Mysteel, price=42.",
+      "top_source": "Iron Ore Mysteel 2026-06-02"
+    },
+    {
+      "id": "q16",
+      "question": "近30天锌价和铜价对比?",
+      "recall@5": 1.0,
+      "faithfulness": 0.0,
+      "answer_preview": "根据 5 条相关记录，回答如下：\n\n【price/lme_nickel】NICKEL LME 2026-06-03 13:00 (2026-06-03T13:00:00+00:00)\n[PRICE] NICKEL LME 2026-06-03 13:00\nDate: 2026-06-03\nMeta: metal=nickel, exchange=LME, price=18182.2, unit=U",
+      "top_source": "NICKEL LME 2026-06-03 13:00"
+    },
+    {
+      "id": "q17",
+      "question": "中国稀土产业政策对全球供应的影响?",
+      "recall@5": 1.0,
+      "faithfulness": 0.5,
+      "answer_preview": "根据 3 条相关记录，回答如下：\n\n【policy/china_re_group】中国稀土集团召开2025年资源保障工作会议 (2026-05-22) (2026-05-22T17:00:00.747324+00:00)\n[POLICY] 中国稀土集团召开2025年资源保障工作会议 (2026-05-22)\nDate: 2026-05-22\nMeta: seed=True, index=90\n会议",
+      "top_source": "中国稀土集团召开2025年资源保障工作会议 (2026-05-22)"
+    },
+    {
+      "id": "q18",
+      "question": "澳洲关键矿产清单包含哪些元素?",
+      "recall@5": 1.0,
+      "faithfulness": 1.0,
+      "answer_preview": "根据 4 条相关记录，回答如下：\n\n【policy/au_disr_critical_minerals】Australia releases updated Critical Minerals Strategy (2026-05-15) (2026-05-15T04:00:00.750321+00:00)\n[POLICY] Australia releases updated Critical M",
+      "top_source": "Australia releases updated Critical Minerals Strategy (2026-05-15)"
+    },
+    {
+      "id": "q19",
+      "question": "mining.com 最近黄金矿业新闻?",
+      "recall@5": 1.0,
+      "faithfulness": 1.0,
+      "answer_preview": "根据 2 条相关记录，回答如下：\n\n【news/mining_com】Mining M&A activity picks up in gold sector (2026-06-07) (2026-06-07T22:00:00.752758+00:00)\n[NEWS] Mining M&A activity picks up in gold sector (2026-06-07)\n\n【news/mi",
+      "top_source": "Mining M&A activity picks up in gold sector (2026-06-07)"
+    },
+    {
+      "id": "q20",
+      "question": "铁矿石和锂价近7天联动情况?",
+      "recall@5": 1.0,
+      "faithfulness": 0.5,
+      "answer_preview": "根据 5 条相关记录，回答如下：\n\n【price/mysteel_iron_ore】Iron Ore Mysteel 2026-06-10 (2026-06-10T13:30:00+00:00)\n[PRICE] Iron Ore Mysteel 2026-06-10\nDate: 2026-06-10\nMeta: metal=iron_ore, exchange=Mysteel, price=37.",
+      "top_source": "Iron Ore Mysteel 2026-06-10"
+    }
+  ]
+}

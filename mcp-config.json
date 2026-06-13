@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "mining-news-mcp": {
+      "command": "python",
+      "args": ["-m", "mcp_servers.mining_news_mcp.server"],
+      "cwd": "."
+    },
+    "mineral-pdf-mcp": {
+      "command": "python",
+      "args": ["-m", "mcp_servers.mineral_pdf_mcp.server"],
+      "cwd": "."
+    },
+    "lme-price-mcp": {
+      "command": "python",
+      "args": ["-m", "mcp_servers.lme_price_mcp.server"],
+      "cwd": "."
+    }
+  }
+}

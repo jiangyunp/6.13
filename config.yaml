@@ -1,0 +1,59 @@
+# Mining aggregation pipeline configuration
+pipeline:
+  lookback_days: 30
+  min_records_per_source: 200
+  request_delay_sec: 1.0
+  user_agent: "Mozilla/5.0 (compatible; MiningPipelineBot/1.0; +research)"
+
+sources:
+  news:
+    - name: mining_com
+      type: rss
+      url: https://www.mining.com/feed/
+      full_text: true
+    - name: sp_global_metals
+      type: rss
+      url: https://www.spglobal.com/platts/en/rss-feed/metals
+      full_text: true
+
+  policy:
+    - name: china_re_group
+      type: html
+      base_url: https://www.cregroup.com
+      list_paths:
+        - /xwzx/gsxw/
+        - /xwzx/mtbd/
+    - name: au_disr_critical_minerals
+      type: html
+      base_url: https://www.industry.gov.au
+      list_paths:
+        - /publications/critical-minerals-strategy-2023-2030
+        - /publications/australias-critical-minerals-strategy
+        - /news
+
+  price:
+    - name: lme_metals
+      type: api
+      symbols: [copper, zinc, nickel]
+      provider: lme_yahoo_proxy
+    - name: shfe_lithium
+      type: api
+      symbol: LC
+      provider: shfe_proxy
+    - name: mysteel_iron_ore
+      type: api
+      symbol: iron_ore
+      provider: mysteel_proxy
+
+vector_store:
+  collection_name: mining_docs
+  persist_dir: data/chroma
+  embedding_model: paraphrase-multilingual-MiniLM-L12-v2
+  chunk_size: 512
+  chunk_overlap: 64
+
+serve:
+  host: 0.0.0.0
+  port: 8000
+  top_k: 5
+  llm_mode: extractive  # extractive | openai (requires OPENAI_API_KEY)

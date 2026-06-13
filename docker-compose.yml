@@ -1,0 +1,29 @@
+services:
+  # One-shot: generate daily brief (spawns 3 MCP stdio servers internally)
+  brief-agent:
+    build: .
+    volumes:
+      - ./output:/app/output
+    command: >
+      python -m agent.run_brief
+      "给我生成一份关于 Pilbara 锂矿的今日简报"
+      -o /app/output/brief.md
+
+  # Optional: expose MCP servers over HTTP for external clients
+  mining-news-mcp:
+    build: .
+    ports:
+      - "8001:8001"
+    command: python -m mcp_servers.mining_news_mcp.server --transport streamable-http --port 8001
+
+  mineral-pdf-mcp:
+    build: .
+    ports:
+      - "8002:8002"
+    command: python -m mcp_servers.mineral_pdf_mcp.server --transport streamable-http --port 8002
+
+  lme-price-mcp:
+    build: .
+    ports:
+      - "8003:8003"
+    command: python -m mcp_servers.lme_price_mcp.server --transport streamable-http --port 8003

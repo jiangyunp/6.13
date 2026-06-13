@@ -1,0 +1,23 @@
+NI 43-101 Technical Report Summary
+Project: Pilgangoora Lithium-Tantalum Project
+Operator: Pilbara Minerals Limited
+Location: Pilbara Region, Western Australia
+
+Mineral Resource Estimate (Effective Date: December 2024)
+
+Category: Indicated Mineral Resources
+  Tonnes: 205.0 million tonnes
+  Grade: 1.19 % Li2O
+  Contained LCE: approximately 2,400 kt LCE
+
+Category: Inferred Mineral Resources
+  Tonnes: 52.0 million tonnes
+  Grade: 1.08 % Li2O
+  Contained LCE: approximately 560 kt LCE
+
+Notes:
+- Mineral Resources are reported in accordance with NI 43-101.
+- Indicated and Inferred categories follow CIM Definition Standards.
+- Ore Reserve estimates are separate and subject to modifying factors.
+
+Reference: sample technical report for MCP demonstration purposes.

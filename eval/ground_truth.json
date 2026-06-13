@@ -1,0 +1,162 @@
+[
+  {
+    "id": "q01",
+    "question": "近7天铜价走势如何?",
+    "relevant_doc_ids": [],
+    "relevant_keywords": ["copper", "铜", "LME", "price", "closing"],
+    "category": "price",
+    "expected_facts": ["copper", "price"]
+  },
+  {
+    "id": "q02",
+    "question": "LME锌价最近有什么变化?",
+    "relevant_doc_ids": [],
+    "relevant_keywords": ["zinc", "锌", "LME", "price"],
+    "category": "price",
+    "expected_facts": ["zinc", "price"]
+  },
+  {
+    "id": "q03",
+    "question": "镍价近30天收盘价是多少?",
+    "relevant_doc_ids": [],
+    "relevant_keywords": ["nickel", "镍", "LME", "close"],
+    "category": "price",
+    "expected_facts": ["nickel"]
+  },
+  {
+    "id": "q04",
+    "question": "上海期货交易所锂价最近表现?",
+    "relevant_doc_ids": [],
+    "relevant_keywords": ["lithium", "锂", "SHFE", "price"],
+    "category": "price",
+    "expected_facts": ["lithium", "SHFE"]
+  },
+  {
+    "id": "q05",
+    "question": "铁矿石62%指数 Mysteel 最新价格?",
+    "relevant_doc_ids": [],
+    "relevant_keywords": ["iron", "铁矿", "Mysteel", "62%"],
+    "category": "price",
+    "expected_facts": ["iron", "ore"]
+  },
+  {
+    "id": "q06",
+    "question": "近7天澳洲锂出口政策有何变化?",
+    "relevant_doc_ids": [],
+    "relevant_keywords": ["australia", "critical", "mineral", "lithium", "export", "policy"],
+    "category": "policy",
+    "expected_facts": ["australia", "critical minerals"]
+  },
+  {
+    "id": "q07",
+    "question": "澳大利亚关键矿产战略主要内容是什么?",
+    "relevant_doc_ids": [],
+    "relevant_keywords": ["critical minerals", "strategy", "australia", "policy"],
+    "category": "policy",
+    "expected_facts": ["critical minerals", "strategy"]
+  },
+  {
+    "id": "q08",
+    "question": "中国稀土集团最近发布了什么政策或新闻?",
+    "relevant_doc_ids": [],
+    "relevant_keywords": ["稀土", "中国稀土", "政策", "集团"],
+    "category": "policy",
+    "expected_facts": ["稀土"]
+  },
+  {
+    "id": "q09",
+    "question": "中国稀土出口管制相关报道?",
+    "relevant_doc_ids": [],
+    "relevant_keywords": ["稀土", "出口", "管制", "rare earth"],
+    "category": "policy",
+    "expected_facts": ["稀土", "出口"]
+  },
+  {
+    "id": "q10",
+    "question": "澳洲 DISR 关键矿产政策更新?",
+    "relevant_doc_ids": [],
+    "relevant_keywords": ["DISR", "critical", "minerals", "australia"],
+    "category": "policy",
+    "expected_facts": ["critical minerals"]
+  },
+  {
+    "id": "q11",
+    "question": "最近矿业并购新闻有哪些?",
+    "relevant_doc_ids": [],
+    "relevant_keywords": ["acquisition", "merger", "M&A", "mining", "deal"],
+    "category": "news",
+    "expected_facts": ["mining"]
+  },
+  {
+    "id": "q12",
+    "question": "铜矿供应短缺相关新闻?",
+    "relevant_doc_ids": [],
+    "relevant_keywords": ["copper", "supply", "shortage", "mining"],
+    "category": "news",
+    "expected_facts": ["copper"]
+  },
+  {
+    "id": "q13",
+    "question": "S&P Global 金属市场最新分析?",
+    "relevant_doc_ids": [],
+    "relevant_keywords": ["metals", "S&P", "market", "analysis"],
+    "category": "news",
+    "expected_facts": ["metals"]
+  },
+  {
+    "id": "q14",
+    "question": "锂矿投资最新动态?",
+    "relevant_doc_ids": [],
+    "relevant_keywords": ["lithium", "investment", "mining"],
+    "category": "news",
+    "expected_facts": ["lithium"]
+  },
+  {
+    "id": "q15",
+    "question": "镍矿生产中断新闻?",
+    "relevant_doc_ids": [],
+    "relevant_keywords": ["nickel", "production", "disruption"],
+    "category": "news",
+    "expected_facts": ["nickel"]
+  },
+  {
+    "id": "q16",
+    "question": "近30天锌价和铜价对比?",
+    "relevant_doc_ids": [],
+    "relevant_keywords": ["zinc", "copper", "price", "LME"],
+    "category": "price",
+    "expected_facts": ["zinc", "copper"]
+  },
+  {
+    "id": "q17",
+    "question": "中国稀土产业政策对全球供应的影响?",
+    "relevant_doc_ids": [],
+    "relevant_keywords": ["稀土", "政策", "供应", "global"],
+    "category": "policy",
+    "expected_facts": ["稀土", "供应"]
+  },
+  {
+    "id": "q18",
+    "question": "澳洲关键矿产清单包含哪些元素?",
+    "relevant_doc_ids": [],
+    "relevant_keywords": ["critical minerals", "list", "australia", "lithium", "rare earth"],
+    "category": "policy",
+    "expected_facts": ["critical minerals"]
+  },
+  {
+    "id": "q19",
+    "question": "mining.com 最近黄金矿业新闻?",
+    "relevant_doc_ids": [],
+    "relevant_keywords": ["gold", "mining", "news"],
+    "category": "news",
+    "expected_facts": ["gold", "mining"]
+  },
+  {
+    "id": "q20",
+    "question": "铁矿石和锂价近7天联动情况?",
+    "relevant_doc_ids": [],
+    "relevant_keywords": ["iron", "lithium", "price"],
+    "category": "price",
+    "expected_facts": ["iron", "lithium"]
+  }
+]
