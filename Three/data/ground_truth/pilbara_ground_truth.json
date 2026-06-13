@@ -1,0 +1,28 @@
+{
+  "report_name": "Pilbara Minerals - NI 43-101 Technical Report",
+  "extraction_results": {
+    "indicated_resources": [
+      {
+        "ore_tonnage_mt": 350.2,
+        "grade_value": 5.8,
+        "grade_unit": "% Li2O",
+        "metal_content": 20310000,
+        "metal_unit": "t"
+      }
+    ],
+    "inferred_resources": [
+      {
+        "ore_tonnage_mt": 180.5,
+        "grade_value": 5.5,
+        "grade_unit": "% Li2O",
+        "metal_content": 9930000,
+        "metal_unit": "t"
+      }
+    ]
+  },
+  "quality_score": 9.5,
+  "iteration_count": 1,
+  "status": "approved",
+  "critic_feedbacks": [],
+  "abstain_reason": null
+}

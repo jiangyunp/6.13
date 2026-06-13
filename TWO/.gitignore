@@ -1,0 +1,10 @@
+data/
+seed/
+output/
+*.pyc
+__pycache__/
+.chroma/
+.env
+*.egg-info/
+.venv/
+venv/

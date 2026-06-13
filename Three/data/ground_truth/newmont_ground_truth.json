@@ -1,0 +1,35 @@
+{
+  "report_name": "Newmont Corporation - NI 43-101 Technical Report",
+  "extraction_results": {
+    "indicated_resources": [
+      {
+        "ore_tonnage_mt": 150.5,
+        "grade_value": 1.25,
+        "grade_unit": "g/t Au",
+        "metal_content": 6050000,
+        "metal_unit": "oz"
+      },
+      {
+        "ore_tonnage_mt": 85.3,
+        "grade_value": 0.95,
+        "grade_unit": "g/t Au",
+        "metal_content": 2610000,
+        "metal_unit": "oz"
+      }
+    ],
+    "inferred_resources": [
+      {
+        "ore_tonnage_mt": 80.2,
+        "grade_value": 0.95,
+        "grade_unit": "g/t Au",
+        "metal_content": 2450000,
+        "metal_unit": "oz"
+      }
+    ]
+  },
+  "quality_score": 9.2,
+  "iteration_count": 2,
+  "status": "approved",
+  "critic_feedbacks": [],
+  "abstain_reason": null
+}

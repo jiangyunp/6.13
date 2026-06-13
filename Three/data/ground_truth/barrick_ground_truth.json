@@ -1,0 +1,35 @@
+{
+  "report_name": "Barrick Gold Corporation - NI 43-101 Technical Report",
+  "extraction_results": {
+    "indicated_resources": [
+      {
+        "ore_tonnage_mt": 220.8,
+        "grade_value": 1.45,
+        "grade_unit": "g/t Au",
+        "metal_content": 10280000,
+        "metal_unit": "oz"
+      }
+    ],
+    "inferred_resources": [
+      {
+        "ore_tonnage_mt": 125.6,
+        "grade_value": 1.15,
+        "grade_unit": "g/t Au",
+        "metal_content": 4650000,
+        "metal_unit": "oz"
+      },
+      {
+        "ore_tonnage_mt": 95.2,
+        "grade_value": 0.85,
+        "grade_unit": "g/t Au",
+        "metal_content": 2600000,
+        "metal_unit": "oz"
+      }
+    ]
+  },
+  "quality_score": 8.7,
+  "iteration_count": 1,
+  "status": "approved",
+  "critic_feedbacks": [],
+  "abstain_reason": null
+}
